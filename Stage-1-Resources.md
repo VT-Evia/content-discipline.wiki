@@ -1,6 +1,6 @@
 ## Surveys of the Content Discipline  
 
-#### Videos
+#### Videos, Webinars, and Podcasts
 
 #### Articles and Chapters
 * Andersen, R. (2014). Rhetorical work in the age of content management: Implications for the field of technical communication. Journal of Business and Technical Communication, 28(2), 115–157.
@@ -12,7 +12,7 @@ An integrative literature review. IEEE Transactions on Professional Communicatio
 
 ## Definitions of Content  
 
-#### Videos
+#### Videos, Webinars, and Podcasts
 
 #### Articles and Chapters
 * Bailie, R. & Evia, C. (2024). Operationalizing content creation. In C. Evia (Ed.), Content operations from start to scale: Perspectives from industry experts (pp. 43–74). Blacksburg: Virginia Tech Publishing.
