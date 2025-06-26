@@ -1,6 +1,6 @@
 Welcome to the content-discipline wiki!
 
 About this repository  
-Navigating the repository  
+Navigating this repository  
 Teaching the stages  
 
