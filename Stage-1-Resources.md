@@ -1,6 +1,8 @@
 ## Surveys of the Content Discipline  
 
 #### Videos, Webinars, and Podcasts
+* Center for Information-Development Management (CIDM), the Data Conversion Laboratory (DCL), and the RWS Group (2022, Aug. 25). [Digital transformation survey 2022: Results, analysis, and projections](https://www.infomanagementcenter.com/product/digital-transformation-survey-2022/) [Webinar].
+
 
 #### Articles and Chapters
 * Andersen, R. (2014). Rhetorical work in the age of content management: Implications for the field of technical communication. Journal of Business and Technical Communication, 28(2), 115–157.
@@ -13,6 +15,8 @@ An integrative literature review. IEEE Transactions on Professional Communicatio
 ## Definitions of Content  
 
 #### Videos, Webinars, and Podcasts
+* [What is Structured Content?](https://www.youtube.com/watch?v=7SWhLVaWVP8&list=PL4ZeW5ujwMiHejcQaJrhxlSCHcRqlTidx&index=2) [video] by Heretto
+* 
 
 #### Articles and Chapters
 * Bailie, R. & Evia, C. (2024). Operationalizing content creation. In C. Evia (Ed.), Content operations from start to scale: Perspectives from industry experts (pp. 43–74). Blacksburg: Virginia Tech Publishing.
